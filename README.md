@@ -1,64 +1,65 @@
-<!-- Profile identity · all graphics are stored locally in this repository. -->
-<div align="center">
+<!-- Profile identity: locally hosted editorial artwork. -->
+<img src="assets/editorial-header.svg" alt="Sergi Virgili — Software Engineer and AWS Solutions Architect. From business needs to reliable systems. Barcelona, Spain." width="100%" />
 
-<img src="assets/engineering-header.svg" alt="Sergi Virgili — Software Engineer and AWS Solutions Architect. Software architecture, AI and agentic engineering." width="100%" />
+**Software Architecture · AI & Agentic Engineering · Technical Mentoring**
 
-**Software Engineer · AWS Solutions Architect · Technical Educator**
+I connect business objectives with technical decisions, building software that solves real problems, evolves with the business and remains reliable in production.
 
-Architecture &nbsp; / &nbsp; Cloud &nbsp; / &nbsp; Artificial Intelligence
+## Business & technology
 
-</div>
+**Product thinking** · Translate business needs into domain models, technical requirements and delivery priorities.
 
-## About
+**Architecture & modernization** · Balance time to market, technical debt, maintainability and the cost of change.
 
-I design and build software with a focus on **architecture, maintainability and operational reliability**. My work spans domain modelling, backend development, system design, cloud infrastructure and continuous delivery.
+**Cloud strategy** · Design AWS solutions around scalability, security, resilience and cost efficiency.
 
-I use AI coding agents as part of my engineering workflow — with explicit specifications, architectural boundaries, automated verification and human oversight. As a technical educator and mentor, I help developers develop the judgement to make sound engineering decisions.
+**AI adoption** · Identify meaningful use cases for AI and agents, with measurable outcomes and controlled execution.
 
-## Engineering disciplines
+<img src="assets/business-to-delivery.svg" alt="Discover the business and domain; design the architecture and evaluate trade-offs; build with engineering practices and agents; deliver with verification and feedback." width="100%" />
 
-<img src="assets/engineering-disciplines.svg" alt="Software and System Architecture: DDD, Hexagonal Architecture, Clean Architecture, modular monoliths, microservices and APIs. AWS Solutions Architecture: cloud-native systems, serverless, containers, infrastructure as code, security and scalability. AI Engineering: LLMs, RAG, MCP, evaluation and guardrails. Agentic Software Engineering: coding agents, harnesses, skills, specifications and orchestration. Software Craftsmanship: SOLID, TDD, design patterns, refactoring, CI/CD and observability. Technical Education: mentoring, training and curriculum design." width="100%" />
+## Engineering expertise
 
-## How I work with AI agents
+| | |
+| :--- | :--- |
+| **Software & System Architecture**<br/>DDD · Hexagonal Architecture · Clean Architecture · System Design · Microservices · Modular Monoliths | **AWS Solutions Architecture**<br/>Cloud Native · Serverless · Containers · Infrastructure as Code · Well-Architected Framework |
+| **AI & Agentic Engineering**<br/>LLMs · RAG · MCP · Context Engineering · Agent Orchestration · Harness Engineering · Evaluation | **Software Craftsmanship & DevOps**<br/>SOLID · TDD · Design Patterns · Refactoring · CI/CD · Security · Observability |
 
-I treat agentic development as an engineering process, not simply as code generation. Agents work within defined boundaries, and their outputs must be supported by evidence.
+I use AI coding agents throughout the development lifecycle, with explicit specifications, architectural boundaries, automated verification and human oversight.
 
-<img src="assets/agentic-workflow.svg" alt="Agentic development lifecycle: specify acceptance criteria, design architecture and document decisions, implement using agents and tools, verify with tests and review, deliver through CI/CD and observe. Continuous feedback and human oversight." width="100%" />
+## Mentoring & technical education
 
-Specifications and acceptance criteria guide implementation. Tests, code review and operational feedback determine whether the result is ready to move forward.
+**IT Academy · Barcelona**
+
+As a software development mentor at IT Academy, I help developers develop technical judgement, autonomy and confidence through practical software engineering.
+
+- Backend development with Java and Spring Boot.
+- Object-oriented design, SOLID, DDD, testing and refactoring.
+- Code reviews, technical feedback and project-based learning.
+- Training design in software architecture, cloud and emerging AI engineering practices.
+
+Beyond teaching tools and frameworks, my goal is to help developers understand **why engineering decisions matter**.
 
 ## Technology ecosystem
 
-**Languages & application development**
-
+**Application development**  
 `Java` `Spring Boot` `TypeScript` `JavaScript` `Python` `C#` `.NET` `PHP` `Laravel` `React` `Vue`
 
-**Cloud & platform engineering**
+**Cloud & infrastructure**  
+`AWS` `Docker` `Terraform` `Pulumi` `AWS CDK` `GitHub Actions`
 
-`AWS` `Docker` `Terraform` `Pulumi` `AWS CDK` `GitHub Actions` `Git`
-
-**Data & persistence**
-
+**Data**  
 `PostgreSQL` `MySQL` `MongoDB` `Redis` `pgvector`
 
-**AI & developer tooling**
-
+**AI & developer tooling**  
 `OpenAI` `Anthropic` `Spring AI` `Codex` `Claude Code` `OpenCode` `MCP`
-
-## Current explorations
-
-- **Agentic engineering:** agent harnesses, reproducible workflows, automated verification and evidence-based delivery.
-- **Reliable AI systems:** context and state management, evaluation, security and observability.
-- **Cloud-native system design:** distributed and event-driven architectures, resilience and infrastructure automation.
-- **Autonomous systems:** experiments with robotics, simulation and agent-controlled environments.
 
 ---
 
+**Currently exploring:** Agentic development workflows · AI evaluation · Autonomous systems & robotics
+
 <div align="center">
 
-**Design with intent. Build with evidence.**
-
-Domain first · Quality by design · Automation with accountability
+**Understand the business. Design the system. Engineer the solution.**
 
 Barcelona, Spain
 
