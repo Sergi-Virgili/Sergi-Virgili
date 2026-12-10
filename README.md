@@ -19,10 +19,7 @@ I connect business objectives with technical decisions, building software that s
 
 ## Engineering expertise
 
-| | |
-| :--- | :--- |
-| **Software & System Architecture**<br/>DDD · Hexagonal Architecture · Clean Architecture · System Design · Microservices · Modular Monoliths | **AWS Solutions Architecture**<br/>Cloud Native · Serverless · Containers · Infrastructure as Code · Well-Architected Framework |
-| **AI & Agentic Engineering**<br/>LLMs · RAG · MCP · Context Engineering · Agent Orchestration · Harness Engineering · Evaluation | **Software Craftsmanship & DevOps**<br/>SOLID · TDD · Design Patterns · Refactoring · CI/CD · Security · Observability |
+<img src="assets/editorial-expertise.svg" width="100%" alt="Software and System Design: DDD, Hexagonal Architecture, Clean Architecture, System Design, Microservices and Modular Monoliths. AWS Solutions Architecture: Cloud Native, Serverless, Containers, Infrastructure as Code, Well-Architected, Security and Scalability. AI and Agentic Engineering: LLMs, RAG, MCP, Context Engineering, Orchestration, Harness Engineering, Evaluation and Guardrails. Craftsmanship and DevOps: SOLID, TDD, Design Patterns, Refactoring, CI/CD, Automated Testing, Security and Observability." />
 
 I use AI coding agents throughout the development lifecycle, with explicit specifications, architectural boundaries, automated verification and human oversight.
 
