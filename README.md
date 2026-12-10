@@ -1,51 +1,141 @@
+<div align="center">
+
 ![Sergi Virgili — Software Engineering, Cloud Architecture and AI](assets/profile-banner.svg)
 
-# Software Engineer · AWS Solutions Architect · AI & Agentic Engineering
+### Software Engineer &nbsp;·&nbsp; AWS Solutions Architect
 
-**Technical Educator & Mentor** · Barcelona, Spain
+**Software Architecture / AI Engineering / Agentic Development**
 
-I design and build maintainable software, cloud-native architectures and intelligent systems. My work combines established software engineering practices with AI engineering and agent-driven development.
+Technical Educator & Mentor · Barcelona, Spain
 
-I focus on translating business requirements into well-designed systems, making architectural decisions explicit, and delivering software that can be tested, operated and evolved with confidence.
+</div>
 
-## Engineering disciplines
+---
 
-| Discipline | Focus |
-| --- | --- |
-| **Software Architecture** | Domain-Driven Design (DDD), Hexagonal Architecture (Ports & Adapters), Clean Architecture, modular monoliths, microservices, event-driven design and API contracts. |
-| **AWS Solutions Architecture** | Cloud-native and serverless systems, containerized workloads, infrastructure as code, security, scalability, resilience and cost-aware design. |
-| **AI Engineering** | LLM-powered applications, retrieval-augmented generation (RAG), tool calling, MCP, context engineering, evaluation and observability. |
-| **Agentic Software Engineering** | AI coding agents, specification-driven development, agent orchestration, context management, automated verification and human oversight. |
-| **Software Quality & DevOps** | SOLID, design patterns, TDD, automated testing, refactoring, CI/CD, observability and secure software delivery. |
-| **Technical Education** | Developer mentoring, curriculum design, technical workshops and project-based software engineering training. |
+## About me
 
-## Technology stack
+I am a software engineer, AWS solutions architect and technical educator working across the entire software development lifecycle — from domain modelling and system design to implementation, cloud infrastructure and continuous delivery.
 
-| Area | Technologies |
-| --- | --- |
-| Languages | Java · TypeScript · JavaScript · Python · C# · PHP |
-| Application development | Spring Boot · Spring AI · .NET · React · Vue · Laravel |
-| Cloud & infrastructure | AWS · Docker · Terraform · Pulumi · GitHub Actions |
-| Data | PostgreSQL · MySQL · MongoDB · Redis |
-| AI & developer tooling | OpenAI · Anthropic · Codex · Claude Code · OpenCode · MCP |
+My approach combines strong software engineering foundations with AI-driven development. I use coding agents as part of my engineering workflow, with explicit specifications, architectural constraints, automated verification and human oversight.
 
-## Current explorations
+I also design technical training and mentor developers, helping them build the architectural thinking and engineering judgement needed to deliver real-world software.
 
-- Designing reliable agentic development workflows and agent harnesses.
-- Building AI applications with measurable evaluation, safety boundaries and operational visibility.
-- Exploring autonomous systems, robotics and cloud-native distributed architectures.
-- Developing practical training in system design, AI engineering and agentic software development.
+## Engineering expertise
 
-## Selected public work
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- [Java Design Katas](https://github.com/Sergi-Virgili/java-design-katas) — practical exercises in domain modelling, TDD, SOLID and refactoring.
+### Software & System Architecture
+Designing software around business capabilities, clear boundaries and explicit trade-offs.
 
-## Engineering philosophy
+- Domain-Driven Design (DDD)
+- Hexagonal Architecture (Ports & Adapters)
+- Clean Architecture & SOLID
+- Modular monoliths & microservices
+- API design, distributed & event-driven systems
 
-- **Domain first.** Model the problem before choosing the implementation.
-- **Architecture with intent.** Choose boundaries and patterns according to requirements, not trends.
-- **Quality by design.** Treat tests, security and observability as engineering requirements.
-- **Automation with accountability.** Give agents clear specifications, controlled tools and verifiable outcomes.
-- **Pragmatism over complexity.** Prefer the simplest design that meets the system's needs.
+</td>
+<td width="50%" valign="top">
 
-*The tools are changing. The need for good engineering is not.*
+### AWS & Cloud Architecture
+Designing secure, resilient and maintainable cloud solutions.
+
+- AWS Well-Architected principles
+- Serverless & container-based architectures
+- Infrastructure as Code (IaC)
+- IAM, networking & cloud security
+- Scalability, availability & cost-aware design
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### AI Engineering
+Integrating language models into applications with controlled behaviour and measurable quality.
+
+- LLM integration & tool calling
+- RAG & semantic search
+- Model Context Protocol (MCP)
+- Context, memory & state management
+- Evaluation, guardrails & observability
+
+</td>
+<td valign="top">
+
+### Agentic Software Engineering
+Using AI agents throughout the software development lifecycle.
+
+- Specification-driven development
+- Agent orchestration & harness design
+- Context engineering & agent skills
+- Automated testing & code review
+- Human-in-the-loop verification
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### Software Quality & Delivery
+Making quality and operational reliability part of the development process.
+
+- TDD, refactoring & design patterns
+- Unit, integration & contract testing
+- CI/CD & infrastructure automation
+- Security, monitoring & observability
+- Architecture Decision Records (ADRs)
+
+</td>
+<td valign="top">
+
+### Technical Education
+Developing engineering capabilities through practical learning.
+
+- Developer mentoring & code review
+- Curriculum & technical workshop design
+- Project-based learning
+- Backend, cloud & AI engineering training
+- Software craftsmanship
+
+</td>
+</tr>
+</table>
+
+## Technology ecosystem
+
+**Languages & application development**
+
+<img src="https://skillicons.dev/icons?i=java,spring,ts,js,react,vue,py,cs,dotnet,php,laravel" alt="Java, Spring, TypeScript, JavaScript, React, Vue, Python, C#, .NET, PHP, Laravel" />
+
+**Cloud, infrastructure & delivery**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,terraform,githubactions,git,linux" alt="AWS, Docker, Terraform, GitHub Actions, Git, Linux" />
+
+AWS CDK · Pulumi · CI/CD · Infrastructure as Code
+
+**Data & persistence**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" alt="PostgreSQL, MySQL, MongoDB, Redis" />
+
+**AI & agentic tooling**
+
+`OpenAI` · `Anthropic` · `Spring AI` · `Codex` · `Claude Code` · `OpenCode` · `MCP`
+
+## Current focus
+
+- **Agentic engineering:** reproducible development workflows, agent harnesses and evidence-based verification.
+- **Reliable AI systems:** evaluation, controlled tool execution, security and operational visibility.
+- **System design:** architectural trade-offs, distributed systems and cloud-native infrastructure.
+- **Applied research:** autonomous systems, robotics and AI-driven workflows.
+
+---
+
+<div align="center">
+
+**Good engineering is about making the right decisions — not simply writing more code.**
+
+Architecture with intent · Quality by design · Automation with accountability
+
+</div>
