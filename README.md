@@ -1,141 +1,65 @@
+<!-- Profile identity · all graphics are stored locally in this repository. -->
 <div align="center">
 
-![Sergi Virgili — Software Engineering, Cloud Architecture and AI](assets/profile-banner.svg)
+<img src="assets/engineering-header.svg" alt="Sergi Virgili — Software Engineer and AWS Solutions Architect. Software architecture, AI and agentic engineering." width="100%" />
 
-### Software Engineer &nbsp;·&nbsp; AWS Solutions Architect
+**Software Engineer · AWS Solutions Architect · Technical Educator**
 
-**Software Architecture / AI Engineering / Agentic Development**
-
-Technical Educator & Mentor · Barcelona, Spain
+Architecture &nbsp; / &nbsp; Cloud &nbsp; / &nbsp; Artificial Intelligence
 
 </div>
 
----
+## About
 
-## About me
+I design and build software with a focus on **architecture, maintainability and operational reliability**. My work spans domain modelling, backend development, system design, cloud infrastructure and continuous delivery.
 
-I am a software engineer, AWS solutions architect and technical educator working across the entire software development lifecycle — from domain modelling and system design to implementation, cloud infrastructure and continuous delivery.
+I use AI coding agents as part of my engineering workflow — with explicit specifications, architectural boundaries, automated verification and human oversight. As a technical educator and mentor, I help developers develop the judgement to make sound engineering decisions.
 
-My approach combines strong software engineering foundations with AI-driven development. I use coding agents as part of my engineering workflow, with explicit specifications, architectural constraints, automated verification and human oversight.
+## Engineering disciplines
 
-I also design technical training and mentor developers, helping them build the architectural thinking and engineering judgement needed to deliver real-world software.
+<img src="assets/engineering-disciplines.svg" alt="Software and System Architecture: DDD, Hexagonal Architecture, Clean Architecture, modular monoliths, microservices and APIs. AWS Solutions Architecture: cloud-native systems, serverless, containers, infrastructure as code, security and scalability. AI Engineering: LLMs, RAG, MCP, evaluation and guardrails. Agentic Software Engineering: coding agents, harnesses, skills, specifications and orchestration. Software Craftsmanship: SOLID, TDD, design patterns, refactoring, CI/CD and observability. Technical Education: mentoring, training and curriculum design." width="100%" />
 
-## Engineering expertise
+## How I work with AI agents
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I treat agentic development as an engineering process, not simply as code generation. Agents work within defined boundaries, and their outputs must be supported by evidence.
 
-### Software & System Architecture
-Designing software around business capabilities, clear boundaries and explicit trade-offs.
+<img src="assets/agentic-workflow.svg" alt="Agentic development lifecycle: specify acceptance criteria, design architecture and document decisions, implement using agents and tools, verify with tests and review, deliver through CI/CD and observe. Continuous feedback and human oversight." width="100%" />
 
-- Domain-Driven Design (DDD)
-- Hexagonal Architecture (Ports & Adapters)
-- Clean Architecture & SOLID
-- Modular monoliths & microservices
-- API design, distributed & event-driven systems
-
-</td>
-<td width="50%" valign="top">
-
-### AWS & Cloud Architecture
-Designing secure, resilient and maintainable cloud solutions.
-
-- AWS Well-Architected principles
-- Serverless & container-based architectures
-- Infrastructure as Code (IaC)
-- IAM, networking & cloud security
-- Scalability, availability & cost-aware design
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### AI Engineering
-Integrating language models into applications with controlled behaviour and measurable quality.
-
-- LLM integration & tool calling
-- RAG & semantic search
-- Model Context Protocol (MCP)
-- Context, memory & state management
-- Evaluation, guardrails & observability
-
-</td>
-<td valign="top">
-
-### Agentic Software Engineering
-Using AI agents throughout the software development lifecycle.
-
-- Specification-driven development
-- Agent orchestration & harness design
-- Context engineering & agent skills
-- Automated testing & code review
-- Human-in-the-loop verification
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### Software Quality & Delivery
-Making quality and operational reliability part of the development process.
-
-- TDD, refactoring & design patterns
-- Unit, integration & contract testing
-- CI/CD & infrastructure automation
-- Security, monitoring & observability
-- Architecture Decision Records (ADRs)
-
-</td>
-<td valign="top">
-
-### Technical Education
-Developing engineering capabilities through practical learning.
-
-- Developer mentoring & code review
-- Curriculum & technical workshop design
-- Project-based learning
-- Backend, cloud & AI engineering training
-- Software craftsmanship
-
-</td>
-</tr>
-</table>
+Specifications and acceptance criteria guide implementation. Tests, code review and operational feedback determine whether the result is ready to move forward.
 
 ## Technology ecosystem
 
 **Languages & application development**
 
-<img src="https://skillicons.dev/icons?i=java,spring,ts,js,react,vue,py,cs,dotnet,php,laravel" alt="Java, Spring, TypeScript, JavaScript, React, Vue, Python, C#, .NET, PHP, Laravel" />
+`Java` `Spring Boot` `TypeScript` `JavaScript` `Python` `C#` `.NET` `PHP` `Laravel` `React` `Vue`
 
-**Cloud, infrastructure & delivery**
+**Cloud & platform engineering**
 
-<img src="https://skillicons.dev/icons?i=aws,docker,terraform,githubactions,git,linux" alt="AWS, Docker, Terraform, GitHub Actions, Git, Linux" />
-
-AWS CDK · Pulumi · CI/CD · Infrastructure as Code
+`AWS` `Docker` `Terraform` `Pulumi` `AWS CDK` `GitHub Actions` `Git`
 
 **Data & persistence**
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" alt="PostgreSQL, MySQL, MongoDB, Redis" />
+`PostgreSQL` `MySQL` `MongoDB` `Redis` `pgvector`
 
-**AI & agentic tooling**
+**AI & developer tooling**
 
-`OpenAI` · `Anthropic` · `Spring AI` · `Codex` · `Claude Code` · `OpenCode` · `MCP`
+`OpenAI` `Anthropic` `Spring AI` `Codex` `Claude Code` `OpenCode` `MCP`
 
-## Current focus
+## Current explorations
 
-- **Agentic engineering:** reproducible development workflows, agent harnesses and evidence-based verification.
-- **Reliable AI systems:** evaluation, controlled tool execution, security and operational visibility.
-- **System design:** architectural trade-offs, distributed systems and cloud-native infrastructure.
-- **Applied research:** autonomous systems, robotics and AI-driven workflows.
+- **Agentic engineering:** agent harnesses, reproducible workflows, automated verification and evidence-based delivery.
+- **Reliable AI systems:** context and state management, evaluation, security and observability.
+- **Cloud-native system design:** distributed and event-driven architectures, resilience and infrastructure automation.
+- **Autonomous systems:** experiments with robotics, simulation and agent-controlled environments.
 
 ---
 
 <div align="center">
 
-**Good engineering is about making the right decisions — not simply writing more code.**
+**Design with intent. Build with evidence.**
 
-Architecture with intent · Quality by design · Automation with accountability
+Domain first · Quality by design · Automation with accountability
+
+Barcelona, Spain
 
 </div>
