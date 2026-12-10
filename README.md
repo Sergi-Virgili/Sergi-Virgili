@@ -41,17 +41,37 @@ Beyond teaching tools and frameworks, my goal is to help developers understand *
 
 ## Technology ecosystem
 
-**Application development**  
-`Java` `Spring Boot` `TypeScript` `JavaScript` `Python` `C#` `.NET` `PHP` `Laravel` `React` `Vue`
-
-**Cloud & infrastructure**  
-`AWS` `Docker` `Terraform` `Pulumi` `AWS CDK` `GitHub Actions`
-
-**Data**  
-`PostgreSQL` `MySQL` `MongoDB` `Redis` `pgvector`
-
-**AI & developer tooling**  
-`OpenAI` `Anthropic` `Spring AI` `Codex` `Claude Code` `OpenCode` `MCP`
+<table>
+<tr>
+<td width="50%" valign="top">
+<b>Application development</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=java,spring,ts,py,react&amp;theme=light" height="32" alt="Java, Spring, TypeScript, Python and React logos" /><br/>
+<sub>Java · Spring Boot · TypeScript · Python · React</sub><br/>
+<sub>Also working with JavaScript, C# / .NET, PHP, Laravel and Vue.</sub>
+</td>
+<td width="50%" valign="top">
+<b>Cloud &amp; platform</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,terraform,githubactions&amp;theme=light" height="32" alt="AWS, Docker, Terraform and GitHub Actions logos" /><br/>
+<sub>AWS · Docker · Terraform · GitHub Actions</sub><br/>
+<sub>Pulumi · AWS CDK</sub>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<b>Data &amp; persistence</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&amp;theme=light" height="32" alt="PostgreSQL, MySQL, MongoDB and Redis logos" /><br/>
+<sub>PostgreSQL · MySQL · MongoDB · Redis · pgvector</sub>
+</td>
+<td valign="top">
+<b>AI &amp; agentic tooling</b><br/><br/>
+<img src="https://cdn.simpleicons.org/openai/412991" height="26" width="26" alt="OpenAI" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/anthropic/D97757" height="26" width="26" alt="Anthropic" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/modelcontextprotocol/7B61B0" height="26" width="26" alt="Model Context Protocol" /><br/>
+<sub>OpenAI · Anthropic · MCP · Spring AI</sub><br/>
+<sub>Codex · Claude Code · OpenCode</sub>
+</td>
+</tr>
+</table>
 
 ---
 
