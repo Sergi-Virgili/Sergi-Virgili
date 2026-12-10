@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="316" viewBox="0 0 1000 316" role="img" aria-labelledby="title">
+<title id="title">Sergi Virgili — Software Engineer, AWS Solutions Architect and AI Engineering</title>
+<defs><clipPath id="frame"><rect width="1000" height="316" rx="14"/></clipPath><pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" fill="none" stroke="#181b2d" stroke-opacity=".14"/></pattern></defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="316" fill="#f5f2e9"/>
+<rect x="734" width="266" height="316" fill="#d7f550"/>
+<rect x="734" width="266" height="316" fill="url(#grid)"/>
+<path d="M734 0V316" stroke="#1b2032" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#171c30">
+<text x="35" y="46" font-size="16" font-weight="700" letter-spacing="2">SOFTWARE / CLOUD / AI</text>
+<text x="32" y="132" font-size="82" font-weight="800" letter-spacing="-4">Sergi Virgili<tspan fill="#ed663b">.</tspan></text>
+<text x="36" y="177" font-size="28" font-weight="700">Software Engineer &amp;</text>
+<text x="36" y="208" font-size="28" font-weight="700">AWS Solutions Architect</text>
+<path d="M36 232H699" stroke="#171c30" stroke-width="1" opacity=".28"/>
+<text x="36" y="263" font-size="23" font-weight="600">From business needs to reliable systems.</text>
+<text x="36" y="290" font-size="15" font-weight="600" letter-spacing="1.6">BARCELONA, SPAIN</text>
+</g>
+<g stroke="#191d31" stroke-width="2" stroke-linejoin="round">
+<path d="M775 177 867 124 959 177 867 230Z" fill="#232740"/>
+<path d="M775 142 867 89 959 142 867 195Z" fill="#b1a3fa"/>
+<path d="M775 107 867 54 959 107 867 160Z" fill="#ff875c"/>
+<path d="M867 54V107L959 107M775 107H867L867 160" fill="none" stroke-opacity=".55"/>
+<path d="M867 195V230" stroke="#f5f2e9" stroke-opacity=".65"/>
+<circle cx="867" cy="107" r="7" fill="#f5f2e9"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#171c30"><text x="753" y="32" font-size="13" letter-spacing="1.6">SYSTEMS THINKING</text><text x="753" y="282" font-size="17">DESIGN. BUILD.</text><text x="753" y="303" font-size="17">EVOLVE.</text></g>
+</g><rect x=".5" y=".5" width="999" height="315" rx="14" fill="none" stroke="#888d80" stroke-opacity=".5"/>
+</svg>
