@@ -38,37 +38,34 @@ Beyond teaching tools and frameworks, my goal is to help developers understand *
 
 ## Technology ecosystem
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<b>Application development</b><br/><br/>
-<img src="https://skillicons.dev/icons?i=java,spring,ts,py,react&amp;theme=light" height="32" alt="Java, Spring, TypeScript, Python and React logos" /><br/>
+<div align="center">
+
+<p>
+<b>APPLICATION DEVELOPMENT</b><br/>
+<img src="https://skillicons.dev/icons?i=java,spring,ts,py,react&amp;theme=light" height="36" alt="Java, Spring, TypeScript, Python and React" /><br/>
 <sub>Java · Spring Boot · TypeScript · Python · React</sub><br/>
-<sub>Also working with JavaScript, C# / .NET, PHP, Laravel and Vue.</sub>
-</td>
-<td width="50%" valign="top">
-<b>Cloud &amp; platform</b><br/><br/>
-<img src="https://skillicons.dev/icons?i=aws,docker,terraform,githubactions&amp;theme=light" height="32" alt="AWS, Docker, Terraform and GitHub Actions logos" /><br/>
-<sub>AWS · Docker · Terraform · GitHub Actions</sub><br/>
-<sub>Pulumi · AWS CDK</sub>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<b>Data &amp; persistence</b><br/><br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&amp;theme=light" height="32" alt="PostgreSQL, MySQL, MongoDB and Redis logos" /><br/>
+<sub>JavaScript · C# / .NET · PHP · Laravel · Vue</sub>
+</p>
+
+<p>
+<b>CLOUD &amp; PLATFORM</b><br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,terraform,githubactions&amp;theme=light" height="36" alt="AWS, Docker, Terraform and GitHub Actions" /><br/>
+<sub>AWS · Docker · Terraform · GitHub Actions · Pulumi · AWS CDK</sub>
+</p>
+
+<p>
+<b>DATA &amp; PERSISTENCE</b><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&amp;theme=light" height="36" alt="PostgreSQL, MySQL, MongoDB and Redis" /><br/>
 <sub>PostgreSQL · MySQL · MongoDB · Redis · pgvector</sub>
-</td>
-<td valign="top">
-<b>AI &amp; agentic tooling</b><br/><br/>
-<img src="https://cdn.simpleicons.org/openai/412991" height="26" width="26" alt="OpenAI" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/anthropic/D97757" height="26" width="26" alt="Anthropic" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/modelcontextprotocol/7B61B0" height="26" width="26" alt="Model Context Protocol" /><br/>
-<sub>OpenAI · Anthropic · MCP · Spring AI</sub><br/>
+</p>
+
+<p>
+<b>AI &amp; AGENTIC TOOLING</b><br/>
+<img src="assets/ai-tooling-labels.svg" width="400" alt="OpenAI, Anthropic, Spring AI and MCP" /><br/>
 <sub>Codex · Claude Code · OpenCode</sub>
-</td>
-</tr>
-</table>
+</p>
+
+</div>
 
 ---
 
